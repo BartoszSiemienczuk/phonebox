@@ -14,7 +14,7 @@ cannot open a Gitea pull request either, so the widget only shows them.
    use organizations) and copy the token: Gitea shows it only once.
 2. In **Settings › General › Gitea**, turn on **Connect Gitea**, paste the server's address (for example
    `https://gitea.example.com`) and the token, and save.
-3. Add a **Gitea** widget (AI & code) to a page.
+3. Add a **Gitea or GitLab** widget (AI & code) to a page. Its **Source** is Gitea by default; for GitLab see [GITLAB.md](GITLAB.md).
 
 The address is the one you open Gitea in, with the scheme. A Gitea under a subfolder (`https://example.com/gitea`)
 works as well.

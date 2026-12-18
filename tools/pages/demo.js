@@ -113,6 +113,7 @@
       trueNas: { enabled: true, servers: [{ name: 'NAS', host: '192.168.1.70', port: 443, username: 'phonebox', apiKeySet: true, fingerprint: '3f9a0c71d2e84b5a96c3e1f07b2d48a5c6e9f1032b7d4a8e5c1f9b3d7a2e6c40' },
         { name: 'Unraid', type: 'unraid', host: '192.168.1.71', port: 443, apiKeySet: true, fingerprint: '9b1e47c03a5d28f6e4c7a91b0d3f58e2a6c4917b3e0d5f82c1a7e46b9d03f5a8' }] },
       gitea: { enabled: true, host: 'https://gitea.example.com' },
+      gitlab: { enabled: true },
     };
     c = JSON.parse(JSON.stringify(c, (_, v) => v === null ? undefined : v)); // the agent leaves unset (null) settings out
     store.set('pb-demo-config', c);
@@ -1344,6 +1345,17 @@
           pr('GooDAnDReaDY/phonebox', 2, 'Document the Gitea access token', 'vadim', 'PENDING')],
         notificationItems: [{ repo: 'ersinkoc/phonebox', title: 'Issue #42: the demo server is slow', type: 'Issue', updated: now() - 1_800_000 },
           { repo: 'GooDAnDReaDY/phonebox', title: 'Release v0.11.1 is out', type: 'Release', updated: now() - 7_200_000 }] } });
+    }
+    // GitLab: made-up merge requests in nested groups (one waiting for a review, two of the user's own with a pipeline)
+    if (path === '/api/gitlab') {
+      const g = (await config()).gitlab || {};
+      if (!g.enabled) return json({ enabled: false, snapshot: null }); // the agent answers like this when GitLab is off
+      const mr = (repo, number, title, author, ci, draft) => ({ repo, number, title, author, draft: !!draft, ci: ci || null, updated: now() - 3_600_000 * number });
+      return json({ enabled: true, snapshot: { user: 'jdoe', notifications: 2, updatedAt: now() - 60_000, error: null,
+        reviewRequests: [mr('platform/backend/api', 12, 'Cache the fare rules', 'someone', null)],
+        myPrs: [mr('jdoe/phonebox', 1, 'GitLab: read the merge requests', 'jdoe', 'FAILURE'),
+          mr('jdoe/phonebox', 2, 'Document the GitLab access token', 'jdoe', 'PENDING', true)],
+        notificationItems: [{ repo: 'platform/backend/api', title: 'Cache the fare rules', type: 'MergeRequest', updated: now() - 1_800_000 }] } });
     }
     // Mail: made-up unread counts for the accounts in the config (never a server or a user name)
     if (path === '/api/mail/test' && method === 'POST') return json({ ok: true, errorKind: null, folders: [{ name: 'INBOX', unread: 3 }] });

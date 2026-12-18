@@ -173,6 +173,11 @@
   // The pull requests are read only while a Gitea widget is on an enabled page, every 5 minutes, with GET requests to that
   // server only.
   "gitea": { "enabled": false },
+  // GitLab for the Gitea widget with the GitLab source (off by default; Settings › General › GitLab, see docs/GITLAB.md). "host" is the
+  // server's address (empty for GitLab.com; it never reaches the phone) and "token" a personal access token with the
+  // read_api scope (write-only). The merge requests are read only while a Gitea widget with the GitLab source is on an enabled page, every 5
+  // minutes, with GET requests to that server only.
+  "gitlab": { "enabled": false },
   // Mail (off by default; Settings › General › Mail, see docs/MAIL.md). Each account: "name", "host", "port" (993, or 143
   // with "startTls"), "username", "password" (write-only; an app password for Gmail) and "folders" (comma-separated,
   // INBOX when empty). Only unread counts are read, with STATUS, every "everySec" (at least 60) seconds while a Mail

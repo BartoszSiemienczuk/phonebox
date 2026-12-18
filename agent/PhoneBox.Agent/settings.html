@@ -1147,6 +1147,17 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         </div>
       </div>
 
+      <div class="card" data-status="gitlab.enabled" data-area="connections">
+        <h3 data-i18n="s.gitlab.title">GitLab</h3>
+        <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="gitlab.enabled" aria-labelledby="gitlabEnabledLabel"><span></span></label> <span id="gitlabEnabledLabel" data-i18n="s.gitlab.enable">Connect GitLab (for the Gitea widget with the GitLab source)</span></div>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.gitlab.hint">Read-only: the agent reads your merge requests every 5 minutes, only while a Gitea widget with the GitLab source is on an enabled page, and never changes anything. Leave the address empty for GitLab.com, or enter your own GitLab server. Paste a personal access token with the read_api scope: it is write-only, stays on this computer and goes only to that server, never to the phone or the log. Step by step: docs/GITLAB.md.</p>
+        <div class="grid2">
+          <div class="field"><label for="gitlabHost" data-i18n="s.gitlab.host">Server address (empty for GitLab.com)</label><input id="gitlabHost" type="text" autocomplete="off" spellcheck="false" placeholder="https://gitlab.com"></div>
+          <div class="field"><label for="gitlabToken" data-i18n="s.gitlab.token">Access token</label><input id="gitlabToken" type="password" autocomplete="new-password" spellcheck="false">
+            <button class="btn sm" id="gitlabTokenRemove" data-i18n="s.gitlab.removeToken" hidden>Remove the saved token</button></div>
+        </div>
+      </div>
+
       <div class="card" data-status="mail.enabled" data-area="connections" id="mailCard">
         <h3 data-i18n="s.mail.title">Mail</h3>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="mail.enabled" aria-labelledby="mailEnabledLabel"><span></span></label> <span id="mailEnabledLabel" data-i18n="s.mail.enable">Count unread mail (for the Mail widget and the "there is unread mail" rule)</span></div>
@@ -1990,6 +2001,7 @@ codex</pre>
 <script src="../panel/locale-zz-numpad.js"></script>
 <script src="../panel/locale-zz-trello.js"></script>
 <script src="../panel/locale-zz-gitea.js"></script>
+<script src="../panel/locale-zz-gitlab.js"></script>
 <script src="../panel/locale-zz-mail.js"></script>
 <script src="../panel/locale-zz-jellyfin.js"></script>
 <script src="../panel/locale-zz-computertime.js"></script>
@@ -5661,6 +5673,22 @@ $('giteaToken').oninput = () => {
   changed();
 };
 $('giteaTokenRemove').onclick = () => { markRemoving(cfg.gitea); cfg.gitea.token = ''; $('giteaToken').value = ''; renderGitea(); changed(); };
+// GitLab: the same write-only token as Gitea; an empty address means GitLab.com
+function renderGitlab() {
+  const saved = !!cfg.gitlab.tokenSet && cfg.gitlab.token !== '';
+  $('gitlabHost').value = typeof cfg.gitlab.host === 'string' ? cfg.gitlab.host : '';
+  $('gitlabToken').value = typeof cfg.gitlab.token === 'string' ? cfg.gitlab.token : '';
+  $('gitlabToken').placeholder = saved ? '••••••••' : '';
+  $('gitlabTokenRemove').hidden = !saved;
+}
+$('gitlabHost').oninput = () => { cfg.gitlab.host = $('gitlabHost').value; changed(); };
+$('gitlabToken').oninput = () => {
+  if ($('gitlabToken').value) cfg.gitlab.token = $('gitlabToken').value;
+  else if (cfg.gitlab.tokenSet && cfg.gitlab.removing) cfg.gitlab.token = '';
+  else delete cfg.gitlab.token;
+  changed();
+};
+$('gitlabTokenRemove').onclick = () => { markRemoving(cfg.gitlab); cfg.gitlab.token = ''; $('gitlabToken').value = ''; renderGitlab(); changed(); };
 // Remove was pressed for this section's saved secret: kept on the object but never saved (not enumerable), and gone with
 // it when the settings are loaded again. A redraw that shows Remove again (typing a new key, then something else
 // redrawing the form) must not turn an emptied field back into "keep the stored one".
@@ -8689,6 +8717,7 @@ function bindForm() {
   renderSlack();
   renderTrello();
   renderGitea();
+  renderGitlab();
   renderOllamaKey();
   renderZaiKey();
   renderMinimaxKey();
@@ -9026,6 +9055,7 @@ function fillDefaults() {
   cfg.slack ??= { enabled: false };
   cfg.trello ??= { enabled: false };
   cfg.gitea ??= { enabled: false };
+  cfg.gitlab ??= { enabled: false };
   cfg.ollama ??= {};
   cfg.zai ??= {};
   cfg.minimax ??= {};

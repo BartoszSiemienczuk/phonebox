@@ -78,13 +78,20 @@ public sealed class GiteaMonitor : BackgroundService
     private const string RefusedMessage =
         "Gitea refused the access token. Make a new one in Gitea (Settings › Applications) and paste it in Settings › General › Gitea.";
 
+    /// <summary>The widget's Source option: Gitea unless it names GitLab, so pages saved before the option keep Gitea.</summary>
+    internal const string SourceOption = "source";
+
+    /// <summary>A widget of this type showing <paramref name="source"/> ("gitea" or "gitlab").</summary>
+    internal static bool Shows(WidgetConfig w, string source) =>
+        w.Type == WidgetType && (w.Str(SourceOption) == GitLabMonitor.Source) == (source == GitLabMonitor.Source);
+
     /// <summary>A Gitea widget on an enabled page.</summary>
     internal static bool Wanted(AgentConfig c) =>
-        c.Widgets(enabledPagesOnly: true).Any(w => w.Type == WidgetType);
+        c.Widgets(enabledPagesOnly: true).Any(w => Shows(w, "gitea"));
 
     /// <summary>A Gitea widget on an enabled page has "List the unread notifications" on (off by default).</summary>
     internal static bool NotesWanted(AgentConfig c) =>
-        c.Widgets(enabledPagesOnly: true).Any(w => w.Type == WidgetType && w.Bool("notifications") == true);
+        c.Widgets(enabledPagesOnly: true).Any(w => Shows(w, "gitea") && w.Bool("notifications") == true);
 
     private static string AccountOf(AgentConfig c) => (c.Gitea.Host ?? "") + ":" + (c.Gitea.Token ?? "");
 

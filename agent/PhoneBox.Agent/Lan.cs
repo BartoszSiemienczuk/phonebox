@@ -240,6 +240,9 @@ public static class Lan
         // the Gitea widget: the pull requests' repository, number, title, author and CI state (read-only; never the address
         // or the token)
         || path == "/api/gitea"
+        // the Gitea widget's GitLab source: the merge requests' project, number, title, author and pipeline state (read-only; never the
+        // address or the token)
+        || path == "/api/gitlab"
         // the Mail widget: each account's name and unread counts (read-only; never the server, user name or password;
         // /api/mail/test stays local)
         || path == "/api/mail"

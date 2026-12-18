@@ -16,7 +16,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md)."
     }
   },
   "tr": {
@@ -32,7 +32,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "İnceleme istekleri, CI durumuyla pull request'leriniz ve kendi Gitea sunucunuzun okunmamış bildirimleri (salt okunur; bir sunucu adresi ve erişim token'ı gerekir, bkz. docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "İnceleme istekleri, CI durumuyla pull/merge request'leriniz ve kendi Gitea sunucunuzdan, GitLab.com'dan ya da kendi GitLab sunucunuzdan bildirimler veya yapılacaklar (salt okunur; erişim token'ı gerekir, bkz. docs/GITEA.md veya docs/GITLAB.md)."
     }
   },
   "de": {
@@ -48,7 +48,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Überprüfungsanfragen, deine Pull-Anfragen mit CI und die ungelesenen Benachrichtigungen deines eigenen Gitea-Servers (nur lesend; braucht eine Serveradresse und ein Zugriffstoken, siehe docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Review-Anfragen, deine Pull- bzw. Merge Requests mit CI sowie Benachrichtigungen oder To-dos von deinem eigenen Gitea-Server, GitLab.com oder deinem eigenen GitLab-Server (nur lesend; braucht ein Zugriffstoken, siehe docs/GITEA.md oder docs/GITLAB.md)."
     }
   },
   "fr": {
@@ -80,7 +80,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Solicitudes de revisión, tus pull requests con CI y las notificaciones sin leer de tu propio servidor Gitea (solo lectura; necesita una dirección de servidor y un token de acceso, consulta docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Solicitudes de revisión, tus pull o merge requests con CI, y notificaciones o tareas pendientes de tu propio servidor Gitea, GitLab.com o tu propio servidor GitLab (solo lectura; necesita un token de acceso, consulta docs/GITEA.md o docs/GITLAB.md)."
     }
   },
   "it": {
@@ -96,7 +96,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Richieste di revisione, le tue richieste pull con CI e le notifiche non lette del tuo server Gitea (solo lettura; serve un indirizzo di server e un token di accesso, vedi docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Richieste di revisione, le tue pull o merge request con la CI, e notifiche o cose da fare dal tuo server Gitea, da GitLab.com o dal tuo server GitLab (sola lettura; serve un token di accesso, vedi docs/GITEA.md o docs/GITLAB.md)."
     }
   },
   "pt": {
@@ -112,7 +112,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Solicitações de revisão, as suas pull requests com CI e as notificações não lidas do seu próprio servidor Gitea (só de leitura; precisa de um endereço de servidor e um token de acesso, ver docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Pedidos de revisão, os seus pull ou merge requests com CI, e notificações ou tarefas pendentes do seu próprio servidor Gitea, do GitLab.com ou do seu próprio servidor GitLab (só leitura; precisa de um token de acesso, veja docs/GITEA.md ou docs/GITLAB.md)."
     }
   },
   "pt-BR": {
@@ -128,7 +128,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Solicitações de revisão, seus pull requests com CI e as notificações não lidas do seu próprio servidor Gitea (somente leitura; precisa de um endereço de servidor e um token de acesso, veja docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Pedidos de revisão, seus pull ou merge requests com CI, e notificações ou tarefas pendentes do seu próprio servidor Gitea, do GitLab.com ou do seu próprio servidor GitLab (somente leitura; precisa de um token de acesso, veja docs/GITEA.md ou docs/GITLAB.md)."
     }
   },
   "ro": {
@@ -144,7 +144,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Cereri de review, pull request-urile tale cu CI și notificările necitite de pe serverul tău Gitea (doar citire; are nevoie de o adresă de server și un token de acces, vezi docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Cereri de review, pull sau merge request-urile tale cu CI și notificări sau sarcini de făcut de pe propriul server Gitea, de pe GitLab.com sau de pe propriul server GitLab (doar citire; necesită un token de acces, vezi docs/GITEA.md sau docs/GITLAB.md)."
     }
   },
   "nl": {
@@ -160,7 +160,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Reviewverzoeken, je pull requests met CI en de ongelezen meldingen van je eigen Gitea-server (alleen lezen; heeft een serveradres en een toegangstoken nodig, zie docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Reviewverzoeken, je pull- of merge requests met CI, en meldingen of to-do's van je eigen Gitea-server, GitLab.com of je eigen GitLab-server (alleen lezen; vereist een toegangstoken, zie docs/GITEA.md of docs/GITLAB.md)."
     }
   },
   "pl": {
@@ -176,7 +176,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Przegląd żądań, twoje pull requesty z CI i nieprzeczytane powiadomienia z twojego własnego serwera Gitea (tylko do odczytu; potrzebuje adresu serwera i tokenu dostępu, zob. docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Prośby o review, Twoje pull lub merge requesty z CI oraz powiadomienia lub zadania do zrobienia z Twojego serwera Gitea, GitLab.com lub Twojego serwera GitLab (tylko odczyt; wymaga tokenu dostępu, zobacz docs/GITEA.md lub docs/GITLAB.md)."
     }
   },
   "ru": {
@@ -192,7 +192,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Запросы на ревью, ваши pull request'ы с CI и непрочитанные уведомления с вашего сервера Gitea (только чтение; нужен адрес сервера и токен доступа, см. docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Запросы на ревью, ваши pull или merge request'ы с CI, а также уведомления или задачи из вашего сервера Gitea, GitLab.com или вашего сервера GitLab (только чтение; нужен токен доступа, см. docs/GITEA.md или docs/GITLAB.md)."
     }
   },
   "el": {
@@ -208,7 +208,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Αιτήματα για review, τα pull request σου με την κατάσταση του CI και τα μη διαβασμένα ειδοποιήσεις του δικού σου διακομιστή Gitea (μόνο ανάγνωση· χρειάζεται διεύθυνση διακομιστή και διακριτικό πρόσβασης, δες docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Αιτήματα ελέγχου, τα pull ή merge request σας με CI, και ειδοποιήσεις ή εκκρεμότητες από τον δικό σας διακομιστή Gitea, το GitLab.com ή τον δικό σας διακομιστή GitLab (μόνο ανάγνωση· χρειάζεται διακριτικό πρόσβασης, δείτε docs/GITEA.md ή docs/GITLAB.md)."
     }
   },
   "vi": {
@@ -224,7 +224,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Yêu cầu review, pull request của bạn kèm CI và thông báo chưa đọc từ máy chủ Gitea của bạn (chỉ đọc; cần địa chỉ máy chủ và token truy cập, xem docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Yêu cầu review, các pull hoặc merge request của bạn kèm CI, cùng thông báo hoặc việc cần làm từ máy chủ Gitea của bạn, GitLab.com hoặc máy chủ GitLab của bạn (chỉ đọc; cần token truy cập, xem docs/GITEA.md hoặc docs/GITLAB.md)."
     }
   },
   "zh": {
@@ -240,7 +240,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "审查请求、带 CI 的 pull request，以及你自己 Gitea 服务器上的未读通知（只读；需要服务器地址和访问令牌，见 docs/GITEA.md）。"
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "来自你自己的 Gitea 服务器、GitLab.com 或你自己的 GitLab 服务器的审查请求、带 CI 状态的拉取/合并请求，以及通知或待办事项（只读；需要访问令牌，参见 docs/GITEA.md 或 docs/GITLAB.md）。"
     }
   },
   "ja": {
@@ -256,7 +256,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "レビュー要求、CI 付きのプルリクエスト、自分の Gitea サーバーの未読通知（読み取り専用。サーバーアドレスとアクセストークンが必要。docs/GITEA.md を参照）。"
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "自分の Gitea サーバー、GitLab.com、または自分の GitLab サーバーからのレビュー依頼、CI 付きのプル／マージリクエスト、通知または To-Do（読み取り専用。アクセストークンが必要です。docs/GITEA.md または docs/GITLAB.md を参照）。"
     }
   },
   "ko": {
@@ -272,7 +272,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "검토 요청, CI가 포함된 풀 요청, 내 Gitea 서버의 읽지 않은 알림 (읽기 전용; 서버 주소와 액세스 토큰 필요, docs/GITEA.md 참고)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "내 Gitea 서버, GitLab.com 또는 내 GitLab 서버의 리뷰 요청, CI가 포함된 내 풀/머지 리퀘스트, 알림 또는 할 일 (읽기 전용, 액세스 토큰 필요, docs/GITEA.md 또는 docs/GITLAB.md 참조)."
     }
   },
   "id": {
@@ -288,7 +288,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Permintaan tinjauan, pull request Anda dengan CI, dan notifikasi belum dibaca dari server Gitea Anda sendiri (hanya baca; butuh alamat server dan token akses, lihat docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Permintaan review, pull atau merge request Anda beserta CI, serta notifikasi atau to-do dari server Gitea Anda sendiri, GitLab.com, atau server GitLab Anda sendiri (hanya baca; perlu token akses, lihat docs/GITEA.md atau docs/GITLAB.md)."
     }
   },
   "th": {
@@ -304,7 +304,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "คำขอตรวจสอบ การเรียกร้องของคุณกับ CI และการแจ้งเตือนที่ยังไม่ได้อ่านจากเซิร์ฟเวอร์ Gitea ของคุณ (อ่านอย่างเดียว ต้องใช้ที่อยู่เซิร์ฟเวอร์และโทเค็นการเข้าถึง ดู docs/GITEA.md)"
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "คำขอรีวิว pull หรือ merge request ของคุณพร้อม CI และการแจ้งเตือนหรือสิ่งที่ต้องทำจากเซิร์ฟเวอร์ Gitea ของคุณเอง GitLab.com หรือเซิร์ฟเวอร์ GitLab ของคุณเอง (อ่านอย่างเดียว ต้องใช้โทเค็นการเข้าถึง ดู docs/GITEA.md หรือ docs/GITLAB.md)"
     }
   },
   "uk": {
@@ -320,7 +320,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Перегляд запитів, ваші запити на звантаження з CI і непрочитані сповіщення з вашого сервера Gitea (лише читання; потрібні адреса сервера і токен доступу, див. docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Запити на рев'ю, ваші pull або merge request'и з CI, а також сповіщення чи завдання з вашого сервера Gitea, GitLab.com або вашого сервера GitLab (лише читання; потрібен токен доступу, див. docs/GITEA.md або docs/GITLAB.md)."
     }
   },
   "hi": {
@@ -336,7 +336,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "समीक्षा अनुरोध, CI के साथ आपके pull requests, और आपके अपने Gitea सर्वर से अपठित सूचनाएँ (केवल पढ़ने के लिए; सर्वर का पता और एक्सेस टोकन चाहिए, docs/GITEA.md देखें)।"
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "आपके अपने Gitea सर्वर, GitLab.com या आपके अपने GitLab सर्वर से समीक्षा अनुरोध, CI के साथ आपके पुल या मर्ज अनुरोध, और सूचनाएँ या करने योग्य काम (केवल पढ़ने के लिए; एक्सेस टोकन चाहिए, docs/GITEA.md या docs/GITLAB.md देखें)।"
     }
   },
   "cs": {
@@ -352,7 +352,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Požadavky na přezkoumání, vaše pull requesty s CI a nepřečtená oznámení z vašeho vlastního serveru Gitea (jen pro čtení; potřebuje adresu serveru a přístupový token, viz docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Žádosti o review, vaše pull nebo merge requesty s CI a oznámení nebo úkoly z vašeho serveru Gitea, GitLab.com nebo vašeho serveru GitLab (jen pro čtení; vyžaduje přístupový token, viz docs/GITEA.md nebo docs/GITLAB.md)."
     }
   },
   "ar": {
@@ -368,7 +368,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "طلبات مراجعة، وطلبات السحب مع CI، والإشعارات غير المقروءة من خادم Gitea الخاص بك (قراءة فقط؛ يحتاج عنوان خادم ورمز وصول، راجع docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "طلبات المراجعة، وطلبات السحب أو الدمج الخاصة بك مع حالة CI، والإشعارات أو المهام من خادم Gitea الخاص بك أو GitLab.com أو خادم GitLab الخاص بك (للقراءة فقط؛ يتطلب رمز وصول، راجع docs/GITEA.md أو docs/GITLAB.md)."
     }
   },
   "fa": {
@@ -384,7 +384,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "درخواست‌های بازبینی، درخواست‌های ادغام شما با وضعیت CI و اعلان‌های خوانده‌نشده از سرور Gitea خودتان (فقط‌خواندنی؛ به نشانی سرور و توکن دسترسی نیاز دارد، docs/GITEA.md را ببینید)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "درخواست‌های بازبینی، درخواست‌های pull یا ادغام شما با وضعیت CI، و اعلان‌ها یا کارهای انجام‌نشده از سرور Gitea خودتان، GitLab.com یا سرور GitLab خودتان (فقط خواندنی؛ به توکن دسترسی نیاز دارد، docs/GITEA.md یا docs/GITLAB.md را ببینید)."
     }
   },
   "zh-Hant": {
@@ -400,7 +400,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "審查請求、帶 CI 的 pull request，以及你自己 Gitea 伺服器上的未讀通知（僅供讀取；需要伺服器位址與存取權杖，見 docs/GITEA.md）。"
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "來自你自己的 Gitea 伺服器、GitLab.com 或你自己的 GitLab 伺服器的審查請求、附 CI 狀態的拉取／合併請求，以及通知或待辦事項（唯讀；需要存取權杖，請參閱 docs/GITEA.md 或 docs/GITLAB.md）。"
     }
   }
 }));
