@@ -12,7 +12,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Access token",
       "s.gitea.removeToken": "Remove the saved token",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Turn on Gitea in Settings › General"
+      "w.gitea.turnOn": "Turn on Gitea in Settings › Connections"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -28,7 +28,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Erişim token'ı",
       "s.gitea.removeToken": "Kayıtlı token'ı kaldır",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Ayarlar › Genel'den Gitea'yı açın"
+      "w.gitea.turnOn": "Ayarlar › Bağlantılar'dan Gitea'yı açın"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -44,7 +44,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Zugriffstoken",
       "s.gitea.removeToken": "Gespeichertes Token entfernen",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Schalte Gitea unter Einstellungen › Allgemein ein"
+      "w.gitea.turnOn": "Schalte Gitea unter Einstellungen › Verbindungen ein"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -60,11 +60,11 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Jeton d'accès",
       "s.gitea.removeToken": "Supprimer le jeton enregistré",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Activez Gitea dans Paramètres › Général"
+      "w.gitea.turnOn": "Activez Gitea dans Paramètres › Connexions"
     },
     "catalog": {
       "Gitea": "Gitea",
-      "Review requests, your pull requests with CI and unread notifications from your own Gitea server (read-only; needs a server address and an access token, see docs/GITEA.md).": "Demandes de revue, vos pull requests avec CI et les notifications non lues de votre propre serveur Gitea (lecture seule ; demande une adresse de serveur et un jeton d'accès, voir docs/GITEA.md)."
+      "Review requests, your pull or merge requests with CI, and notifications or to-dos from your own Gitea server, GitLab.com or your own GitLab server (read-only; needs an access token, see docs/GITEA.md or docs/GITLAB.md).": "Demandes de revue, vos pull ou merge requests avec leur CI, et notifications ou tâches à faire depuis votre propre serveur Gitea, GitLab.com ou votre propre serveur GitLab (lecture seule ; nécessite un jeton d'accès, voir docs/GITEA.md ou docs/GITLAB.md)."
     }
   },
   "es": {
@@ -76,7 +76,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token de acceso",
       "s.gitea.removeToken": "Quitar el token guardado",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Activa Gitea en Ajustes › General"
+      "w.gitea.turnOn": "Activa Gitea en Ajustes › Conexiones"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -92,7 +92,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token di accesso",
       "s.gitea.removeToken": "Rimuovi il token salvato",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Attiva Gitea in Impostazioni › Generali"
+      "w.gitea.turnOn": "Attiva Gitea in Impostazioni › Connessioni"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -108,7 +108,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token de acesso",
       "s.gitea.removeToken": "Remover o token guardado",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Ative o Gitea em Definições › Geral"
+      "w.gitea.turnOn": "Ative o Gitea em Definições › Ligações"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -124,7 +124,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token de acesso",
       "s.gitea.removeToken": "Remover o token salvo",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Ative o Gitea em Configurações › Geral"
+      "w.gitea.turnOn": "Ative o Gitea em Configurações › Conexões"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -140,7 +140,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token de acces",
       "s.gitea.removeToken": "Elimină tokenul salvat",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Activează Gitea în Setări › General"
+      "w.gitea.turnOn": "Activează Gitea în Setări › Conexiuni"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -156,7 +156,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Toegangstoken",
       "s.gitea.removeToken": "Opgeslagen token verwijderen",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Zet Gitea aan in Instellingen › Algemeen"
+      "w.gitea.turnOn": "Zet Gitea aan in Instellingen › Verbindingen"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -172,7 +172,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token dostępu",
       "s.gitea.removeToken": "Usuń zapisany token",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Włącz Gitea w Ustawienia › Ogólne"
+      "w.gitea.turnOn": "Włącz Gitea w Ustawienia › Połączenia"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -188,7 +188,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Токен доступа",
       "s.gitea.removeToken": "Удалить сохранённый токен",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Включите Gitea в Настройки › Общие"
+      "w.gitea.turnOn": "Включите Gitea в Настройки › Подключения"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -204,7 +204,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Διακριτικό πρόσβασης",
       "s.gitea.removeToken": "Αφαίρεση του αποθηκευμένου token",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Ενεργοποιήστε το Gitea στις Ρυθμίσεις › Γενικά"
+      "w.gitea.turnOn": "Ενεργοποιήστε το Gitea στις Ρυθμίσεις › Συνδέσεις"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -220,7 +220,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token truy cập",
       "s.gitea.removeToken": "Xóa token đã lưu",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Bật Gitea trong Cài đặt › Chung"
+      "w.gitea.turnOn": "Bật Gitea trong Cài đặt › Kết nối"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -236,7 +236,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "访问令牌",
       "s.gitea.removeToken": "删除已保存的令牌",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "请在 设置 › 通用 中开启 Gitea"
+      "w.gitea.turnOn": "请在 设置 › 连接 中开启 Gitea"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -252,7 +252,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "アクセストークン",
       "s.gitea.removeToken": "保存済みのトークンを削除",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "設定 › 一般 で Gitea をオンにしてください"
+      "w.gitea.turnOn": "設定 › 接続 で Gitea をオンにしてください"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -268,7 +268,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "액세스 토큰",
       "s.gitea.removeToken": "저장된 토큰 삭제",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "설정 › 일반에서 Gitea를 켜세요"
+      "w.gitea.turnOn": "설정 › 연결에서 Gitea를 켜세요"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -284,7 +284,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Token akses",
       "s.gitea.removeToken": "Hapus token tersimpan",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Aktifkan Gitea di Pengaturan › Umum"
+      "w.gitea.turnOn": "Aktifkan Gitea di Pengaturan › Koneksi"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -300,7 +300,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "โทเค็นการเข้าถึง",
       "s.gitea.removeToken": "ลบโทเค็นที่บันทึกไว้",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "เปิด Gitea ใน การตั้งค่า › ทั่วไป"
+      "w.gitea.turnOn": "เปิด Gitea ใน การตั้งค่า › การเชื่อมต่อ"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -316,7 +316,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Токен доступу",
       "s.gitea.removeToken": "Видалити збережений токен",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Увімкніть Gitea в Налаштування › Загальні"
+      "w.gitea.turnOn": "Увімкніть Gitea в Налаштування › Підключення"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -332,7 +332,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "एक्सेस टोकन",
       "s.gitea.removeToken": "सहेजा गया टोकन हटाएँ",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "सेटिंग्स › सामान्य में Gitea चालू करें"
+      "w.gitea.turnOn": "सेटिंग्स › कनेक्शन में Gitea चालू करें"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -348,7 +348,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "Přístupový token",
       "s.gitea.removeToken": "Odebrat uložený token",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Zapněte Gitea v Nastavení › Obecné"
+      "w.gitea.turnOn": "Zapněte Gitea v Nastavení › Připojení"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -364,7 +364,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "رمز الوصول",
       "s.gitea.removeToken": "إزالة الرمز المحفوظ",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "فعّل Gitea من الإعدادات › عام"
+      "w.gitea.turnOn": "فعّل Gitea من الإعدادات › الاتصالات"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -380,7 +380,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "توکن دسترسی",
       "s.gitea.removeToken": "حذف توکن ذخیره‌شده",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "Gitea را در تنظیمات › عمومی روشن کنید"
+      "w.gitea.turnOn": "Gitea را در تنظیمات › اتصال‌ها روشن کنید"
     },
     "catalog": {
       "Gitea": "Gitea",
@@ -396,7 +396,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitea.token": "存取權杖",
       "s.gitea.removeToken": "移除已儲存的權杖",
       "w.gitea.title": "Gitea",
-      "w.gitea.turnOn": "請在 設定 › 一般 中開啟 Gitea"
+      "w.gitea.turnOn": "請在 設定 › 連線 中開啟 Gitea"
     },
     "catalog": {
       "Gitea": "Gitea",

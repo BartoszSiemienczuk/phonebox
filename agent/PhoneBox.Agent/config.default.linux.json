@@ -168,12 +168,12 @@
   // docs/TRELLO.md). "key" and "token" are write-only and never reach the phone; the cards are read only while a Task board
   // widget or an enabled rule uses them, every 5 minutes, with GET requests to api.trello.com only.
   "trello": { "enabled": false },
-  // The user's own Gitea server for the Gitea widget (off by default; Settings › General › Gitea, see docs/GITEA.md).
+  // The user's own Gitea server for the Gitea widget (off by default; Settings › Connections › Gitea, see docs/GITEA.md).
   // "host" is the server's address (http or https; it never reaches the phone) and "token" an access token (write-only).
   // The pull requests are read only while a Gitea widget is on an enabled page, every 5 minutes, with GET requests to that
   // server only.
   "gitea": { "enabled": false },
-  // GitLab for the Gitea widget with the GitLab source (off by default; Settings › General › GitLab, see docs/GITLAB.md). "host" is the
+  // GitLab for the Gitea widget with the GitLab source (off by default; Settings › Connections › GitLab, see docs/GITLAB.md). "host" is the
   // server's address (empty for GitLab.com; it never reaches the phone) and "token" a personal access token with the
   // read_api scope (write-only). The merge requests are read only while a Gitea widget with the GitLab source is on an enabled page, every 5
   // minutes, with GET requests to that server only.

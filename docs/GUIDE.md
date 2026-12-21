@@ -615,7 +615,7 @@ in the computer's browser. More in [TRELLO.md](TRELLO.md).
 
 The **Gitea or GitLab** widget shows the pull requests of your own Gitea server: the ones waiting for your review, your own open
 pull requests with their CI state, and how many notifications are unread. Paste the server's address and an access
-token in **Settings › General › Gitea**: the agent reads them every 5 minutes, only while a Gitea widget is on an
+token in **Settings › Connections › Gitea**: the agent reads them every 5 minutes, only while a Gitea widget is on an
 enabled page, and never changes anything in Gitea. The phone gets each pull request's repository, number, title,
 author, draft state and CI state, never the server's address, the token or a link. More in [GITEA.md](GITEA.md).
 
@@ -623,7 +623,7 @@ author, draft state and CI state, never the server's address, the token or a lin
 
 Set the **Gitea or GitLab** widget's **Source** to GitLab and it shows the merge requests of GitLab.com or your own GitLab server: the ones waiting for your
 review, your own open merge requests with their pipeline state, and how many to-dos are pending. Paste a personal access
-token with the `read_api` scope in **Settings › General › GitLab**, and the server's address if it is not GitLab.com:
+token with the `read_api` scope in **Settings › Connections › GitLab**, and the server's address if it is not GitLab.com:
 the agent reads them every 5 minutes, only while a widget with the GitLab source is on an enabled page, and never changes anything in
 GitLab. The phone gets each merge request's project, number, title, author, draft state and pipeline state, never the
 server's address, the token or a link. More in [GITLAB.md](GITLAB.md).

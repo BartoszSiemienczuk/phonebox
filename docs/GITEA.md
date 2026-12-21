@@ -12,7 +12,7 @@ cannot open a Gitea pull request either, so the widget only shows them.
    Access Tokens** and generate a new token. Give it the scopes to read your repositories, your issues and your
    notifications (`read:repository`, `read:issue`, `read:user` and `read:notification`, plus `read:organization` if you
    use organizations) and copy the token: Gitea shows it only once.
-2. In **Settings › General › Gitea**, turn on **Connect Gitea**, paste the server's address (for example
+2. In **Settings › Connections › Gitea**, turn on **Connect Gitea**, paste the server's address (for example
    `https://gitea.example.com`) and the token, and save.
 3. Add a **Gitea or GitLab** widget (AI & code) to a page. Its **Source** is Gitea by default; for GitLab see [GITLAB.md](GITLAB.md).
 

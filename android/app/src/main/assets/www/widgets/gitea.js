@@ -3,8 +3,8 @@ import { W } from '../registry.js';
 import { every } from './helpers.js';
 
 // ---------------------------------------------------------------- Gitea or GitLab: review requests and my own
-// The agent reads the user's own Gitea server (Settings › General › Gitea, docs/GITEA.md) or GitLab.com or their own GitLab
-// server (Settings › General › GitLab, docs/GITLAB.md), read-only, every five minutes while a widget with that source is on
+// The agent reads the user's own Gitea server (Settings › Connections › Gitea, docs/GITEA.md) or GitLab.com or their own GitLab
+// server (Settings › Connections › GitLab, docs/GITLAB.md), read-only, every five minutes while a widget with that source is on
 // an enabled page, so the widget reads /api/gitea or /api/gitlab: each pull or merge request's repository, number, title,
 // author and CI state. Never the server address, the token or a link: the phone cannot open one.
 
@@ -43,7 +43,7 @@ function noteRow(n) {
  * The widget for one source, drawn from the agent's cached answer: Gitea (/api/gitea) and GitLab (/api/gitlab) send the
  * same shape. `sep` goes between the repository and the number ("#" for pull requests, "!" for GitLab merge requests).
  */
-function forgeWidget({ path, color, title, turnOn, sep, notesLabel, notesOption, mineLabel }) {
+function forgeWidget({ path, color, title, turnOn, turnOnHint, sep, notesLabel, notesOption, mineLabel }) {
   return {
   needs: ['tick'],
   create(box, { o }) {
@@ -65,7 +65,8 @@ function forgeWidget({ path, color, title, turnOn, sep, notesLabel, notesOption,
       if (failed) { err.textContent = t('w.unavailable'); return; }
       if (!data) return;
       if (!data.enabled) {
-        err.textContent = t(turnOn);
+        // the Source option is easy to miss: a turned-off Gitea also says how to show GitLab instead
+        err.textContent = turnOnHint ? t(turnOn) + ' ' + t(turnOnHint) : t(turnOn);
         // a turned-off host leaves nothing behind: no rows and no notification titles
         user.textContent = '';
         bell.replaceChildren();
@@ -107,7 +108,7 @@ function forgeWidget({ path, color, title, turnOn, sep, notesLabel, notesOption,
 }
 
 const SOURCES = {
-  gitea: forgeWidget({ path: '/gitea', color: '#609926', title: 'w.gitea.title', turnOn: 'w.gitea.turnOn', sep: '#',
+  gitea: forgeWidget({ path: '/gitea', color: '#609926', title: 'w.gitea.title', turnOn: 'w.gitea.turnOn', turnOnHint: 'w.gitea.forGitlab', sep: '#',
     notesLabel: 'Notifications', notesOption: 'notifications', mineLabel: 'My pull requests' }), // Gitea's own green
   gitlab: forgeWidget({ path: '/gitlab', color: '#fc6d26', title: 'w.gitlab.title', turnOn: 'w.gitlab.turnOn', sep: '!',
     notesLabel: 'To-dos', notesOption: 'todos', mineLabel: 'My merge requests' }), // GitLab's own orange

@@ -31,7 +31,7 @@ internal sealed class GiteaErrorException(string message, bool auth = false, boo
 }
 
 /// <summary>
-/// Reads the user's own Gitea server, read-only, with the access token in Settings › General › Gitea: only while a Gitea
+/// Reads the user's own Gitea server, read-only, with the access token in Settings › Connections › Gitea: only while a Gitea
 /// widget is on an enabled page, every <see cref="PollEvery"/>, one reading however many phones ask. Four requests a
 /// reading (the account, the two pull request lists, the unread notifications) and two more for each pull request whose CI
 /// state is wanted. Nothing is created, changed or commented on. Everything stays in memory; a phone request only reads
@@ -76,7 +76,7 @@ public sealed class GiteaMonitor : BackgroundService
     internal static GiteaSnapshot Empty(string? error) => new(null, 0, [], [], null, error);
 
     private const string RefusedMessage =
-        "Gitea refused the access token. Make a new one in Gitea (Settings › Applications) and paste it in Settings › General › Gitea.";
+        "Gitea refused the access token. Make a new one in Gitea (Settings › Applications) and paste it in Settings › Connections › Gitea.";
 
     /// <summary>The widget's Source option: Gitea unless it names GitLab, so pages saved before the option keep Gitea.</summary>
     internal const string SourceOption = "source";
@@ -130,7 +130,7 @@ public sealed class GiteaMonitor : BackgroundService
         if (c.Gitea.Host is not { } host || !GiteaConfig.ValidToken(c.Gitea.Token))
         {
             _published = new(Empty(c.Gitea.Host is null || c.Gitea.Token is null
-                ? "Paste your Gitea server address and access token in Settings › General › Gitea."
+                ? "Paste your Gitea server address and access token in Settings › Connections › Gitea."
                 : "The Gitea address or access token does not look right. See docs/GITEA.md."), account);
             return;
         }
@@ -338,7 +338,7 @@ public sealed class GiteaMonitor : BackgroundService
         if (response.StatusCode == HttpStatusCode.Forbidden)
             throw new GiteaErrorException("Gitea refused the request. The token may not have the read permission.");
         if (response.StatusCode == HttpStatusCode.NotFound)
-            throw new GiteaErrorException("Gitea has no answer at that address. Check the server address in Settings › General › Gitea.");
+            throw new GiteaErrorException("Gitea has no answer at that address. Check the server address in Settings › Connections › Gitea.");
         if (code is >= 300 and < 400)
             throw new GiteaErrorException("Gitea sent the request somewhere else. Use the address the server answers on.");
         if (response.StatusCode == HttpStatusCode.TooManyRequests)

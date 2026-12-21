@@ -12,7 +12,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Access token",
       "s.gitlab.removeToken": "Remove the saved token",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Turn on GitLab in Settings › General"
+      "w.gitlab.turnOn": "Turn on GitLab in Settings › Connections",
+      "w.gitea.forGitlab": "For GitLab, set this widget's Source to GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -29,7 +30,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Erişim token'ı",
       "s.gitlab.removeToken": "Kayıtlı token'ı kaldır",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Ayarlar › Genel'den GitLab'ı açın"
+      "w.gitlab.turnOn": "Ayarlar › Bağlantılar'dan GitLab'ı açın",
+      "w.gitea.forGitlab": "GitLab için bu widget'ın Kaynak ayarını GitLab yapın."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -50,7 +52,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Zugriffstoken",
       "s.gitlab.removeToken": "Gespeichertes Token entfernen",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Schalte GitLab unter Einstellungen › Allgemein ein"
+      "w.gitlab.turnOn": "Schalte GitLab unter Einstellungen › Verbindungen ein",
+      "w.gitea.forGitlab": "Für GitLab stelle die Quelle dieses Widgets auf GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -71,7 +74,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Jeton d'accès",
       "s.gitlab.removeToken": "Supprimer le jeton enregistré",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Activez GitLab dans Réglages › Général"
+      "w.gitlab.turnOn": "Activez GitLab dans Paramètres › Connexions",
+      "w.gitea.forGitlab": "Pour GitLab, réglez la Source de ce widget sur GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -92,7 +96,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token de acceso",
       "s.gitlab.removeToken": "Quitar el token guardado",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Activa GitLab en Ajustes › General"
+      "w.gitlab.turnOn": "Activa GitLab en Ajustes › Conexiones",
+      "w.gitea.forGitlab": "Para GitLab, cambia la Fuente de este widget a GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -113,7 +118,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token di accesso",
       "s.gitlab.removeToken": "Rimuovi il token salvato",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Attiva GitLab in Impostazioni › Generali"
+      "w.gitlab.turnOn": "Attiva GitLab in Impostazioni › Connessioni",
+      "w.gitea.forGitlab": "Per GitLab, imposta la Sorgente di questo widget su GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -134,7 +140,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token de acesso",
       "s.gitlab.removeToken": "Remover o token guardado",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Ative o GitLab em Definições › Geral"
+      "w.gitlab.turnOn": "Ative o GitLab em Definições › Ligações",
+      "w.gitea.forGitlab": "Para o GitLab, defina a Origem deste widget como GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -155,7 +162,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token de acesso",
       "s.gitlab.removeToken": "Remover o token salvo",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Ative o GitLab em Configurações › Geral"
+      "w.gitlab.turnOn": "Ative o GitLab em Configurações › Conexões",
+      "w.gitea.forGitlab": "Para o GitLab, defina a Origem deste widget como GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -176,7 +184,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token de acces",
       "s.gitlab.removeToken": "Elimină tokenul salvat",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Activează GitLab în Setări › General"
+      "w.gitlab.turnOn": "Activează GitLab în Setări › Conexiuni",
+      "w.gitea.forGitlab": "Pentru GitLab, setează Sursa acestui widget pe GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -197,7 +206,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Toegangstoken",
       "s.gitlab.removeToken": "Opgeslagen token verwijderen",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Zet GitLab aan in Instellingen › Algemeen"
+      "w.gitlab.turnOn": "Zet GitLab aan in Instellingen › Verbindingen",
+      "w.gitea.forGitlab": "Voor GitLab: zet de Bron van deze widget op GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -218,7 +228,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token dostępu",
       "s.gitlab.removeToken": "Usuń zapisany token",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Włącz GitLab w Ustawienia › Ogólne"
+      "w.gitlab.turnOn": "Włącz GitLab w Ustawienia › Połączenia",
+      "w.gitea.forGitlab": "Dla GitLab ustaw Źródło tego widżetu na GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -239,7 +250,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Токен доступа",
       "s.gitlab.removeToken": "Удалить сохранённый токен",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Включите GitLab в Настройки › Общие"
+      "w.gitlab.turnOn": "Включите GitLab в Настройки › Подключения",
+      "w.gitea.forGitlab": "Для GitLab выберите в этом виджете Источник: GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -260,7 +272,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Διακριτικό πρόσβασης",
       "s.gitlab.removeToken": "Αφαίρεση του αποθηκευμένου token",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Ενεργοποιήστε το GitLab στις Ρυθμίσεις › Γενικά"
+      "w.gitlab.turnOn": "Ενεργοποιήστε το GitLab στις Ρυθμίσεις › Συνδέσεις",
+      "w.gitea.forGitlab": "Για το GitLab, ορίστε την Πηγή αυτού του widget σε GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -281,7 +294,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token truy cập",
       "s.gitlab.removeToken": "Xóa token đã lưu",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Bật GitLab trong Cài đặt › Chung"
+      "w.gitlab.turnOn": "Bật GitLab trong Cài đặt › Kết nối",
+      "w.gitea.forGitlab": "Với GitLab, đặt Nguồn của widget này thành GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -302,7 +316,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "访问令牌",
       "s.gitlab.removeToken": "删除已保存的令牌",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "在 设置 › 常规 中打开 GitLab"
+      "w.gitlab.turnOn": "在 设置 › 连接 中打开 GitLab",
+      "w.gitea.forGitlab": "如需 GitLab，请将此小组件的来源设为 GitLab。"
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -323,7 +338,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "アクセストークン",
       "s.gitlab.removeToken": "保存済みのトークンを削除",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "設定 › 一般 で GitLab をオンにしてください"
+      "w.gitlab.turnOn": "設定 › 接続 で GitLab をオンにしてください",
+      "w.gitea.forGitlab": "GitLab を使うには、このウィジェットのソースを GitLab にしてください。"
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -344,7 +360,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "액세스 토큰",
       "s.gitlab.removeToken": "저장된 토큰 삭제",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "설정 › 일반에서 GitLab을 켜세요"
+      "w.gitlab.turnOn": "설정 › 연결에서 GitLab을 켜세요",
+      "w.gitea.forGitlab": "GitLab을 쓰려면 이 위젯의 소스를 GitLab으로 설정하세요."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -365,7 +382,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Token akses",
       "s.gitlab.removeToken": "Hapus token tersimpan",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Nyalakan GitLab di Pengaturan › Umum"
+      "w.gitlab.turnOn": "Nyalakan GitLab di Pengaturan › Koneksi",
+      "w.gitea.forGitlab": "Untuk GitLab, atur Sumber widget ini ke GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -386,7 +404,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "โทเค็นการเข้าถึง",
       "s.gitlab.removeToken": "ลบโทเค็นที่บันทึกไว้",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "เปิด GitLab ใน การตั้งค่า › ทั่วไป"
+      "w.gitlab.turnOn": "เปิด GitLab ใน การตั้งค่า › การเชื่อมต่อ",
+      "w.gitea.forGitlab": "สำหรับ GitLab ให้ตั้งแหล่งของวิดเจ็ตนี้เป็น GitLab"
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -407,7 +426,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Токен доступу",
       "s.gitlab.removeToken": "Видалити збережений токен",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Увімкніть GitLab у Налаштування › Загальні"
+      "w.gitlab.turnOn": "Увімкніть GitLab у Налаштування › Підключення",
+      "w.gitea.forGitlab": "Для GitLab виберіть у цьому віджеті Джерело: GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -428,7 +448,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "एक्सेस टोकन",
       "s.gitlab.removeToken": "सहेजा गया टोकन हटाएँ",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "सेटिंग्स › सामान्य में GitLab चालू करें"
+      "w.gitlab.turnOn": "सेटिंग्स › कनेक्शन में GitLab चालू करें",
+      "w.gitea.forGitlab": "GitLab के लिए, इस विजेट का स्रोत GitLab पर सेट करें।"
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -449,7 +470,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "Přístupový token",
       "s.gitlab.removeToken": "Odebrat uložený token",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "Zapněte GitLab v Nastavení › Obecné"
+      "w.gitlab.turnOn": "Zapněte GitLab v Nastavení › Připojení",
+      "w.gitea.forGitlab": "Pro GitLab nastavte Zdroj tohoto widgetu na GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -470,7 +492,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "رمز الوصول",
       "s.gitlab.removeToken": "إزالة الرمز المحفوظ",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "فعّل GitLab من الإعدادات › عام"
+      "w.gitlab.turnOn": "فعّل GitLab من الإعدادات › الاتصالات",
+      "w.gitea.forGitlab": "لاستخدام GitLab، اضبط مصدر هذه الأداة على GitLab."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -491,7 +514,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "توکن دسترسی",
       "s.gitlab.removeToken": "حذف توکن ذخیره‌شده",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "GitLab را در تنظیمات › عمومی روشن کنید"
+      "w.gitlab.turnOn": "GitLab را در تنظیمات › اتصال‌ها روشن کنید",
+      "w.gitea.forGitlab": "برای GitLab، منبع این ابزارک را روی GitLab بگذارید."
     },
     "catalog": {
       "GitLab": "GitLab",
@@ -512,7 +536,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.gitlab.token": "存取權杖",
       "s.gitlab.removeToken": "移除已儲存的權杖",
       "w.gitlab.title": "GitLab",
-      "w.gitlab.turnOn": "在 設定 › 一般 中開啟 GitLab"
+      "w.gitlab.turnOn": "在 設定 › 連線 中開啟 GitLab",
+      "w.gitea.forGitlab": "如需 GitLab，請將此小工具的來源設為 GitLab。"
     },
     "catalog": {
       "GitLab": "GitLab",

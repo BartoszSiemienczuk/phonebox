@@ -13,7 +13,7 @@ internal sealed class GitLabErrorException(string message, bool auth = false, bo
 }
 
 /// <summary>
-/// Reads GitLab.com or the user's own GitLab server (API v4), read-only, with the personal access token in Settings › General ›
+/// Reads GitLab.com or the user's own GitLab server (API v4), read-only, with the personal access token in Settings › Connections ›
 /// GitLab: only while a Gitea widget with the GitLab source is on an enabled page, every <see cref="PollEvery"/>, one reading
 /// however many phones ask. Four requests a reading (the account, the two merge request lists, the pending to-do count),
 /// one more for the to-dos themselves when a widget lists them, and one for each merge request whose pipeline state is
@@ -61,7 +61,7 @@ public sealed class GitLabMonitor : BackgroundService
     }
 
     private const string RefusedMessage =
-        "GitLab refused the access token. Make a new one in GitLab (Preferences › Access tokens, read_api scope) and paste it in Settings › General › GitLab.";
+        "GitLab refused the access token. Make a new one in GitLab (Preferences › Access tokens, read_api scope) and paste it in Settings › Connections › GitLab.";
 
     /// <summary>A Gitea widget with the GitLab source on an enabled page.</summary>
     internal static bool Wanted(AgentConfig c) =>
@@ -108,7 +108,7 @@ public sealed class GitLabMonitor : BackgroundService
         if (GiteaConfig.CleanHost(c.GitLab.EffectiveHost) is not { } host || !GitLabConfig.ValidToken(c.GitLab.Token))
         {
             _published = new(GiteaMonitor.Empty(c.GitLab.Token is null
-                ? "Paste a GitLab access token in Settings › General › GitLab."
+                ? "Paste a GitLab access token in Settings › Connections › GitLab."
                 : "The GitLab address or access token does not look right. See docs/GITLAB.md."), account);
             return;
         }
@@ -292,7 +292,7 @@ public sealed class GitLabMonitor : BackgroundService
         if (response.StatusCode == HttpStatusCode.Forbidden)
             throw new GitLabErrorException("GitLab refused the request. The token needs the read_api scope.");
         if (response.StatusCode == HttpStatusCode.NotFound)
-            throw new GitLabErrorException("GitLab has no answer at that address. Check the server address in Settings › General › GitLab.");
+            throw new GitLabErrorException("GitLab has no answer at that address. Check the server address in Settings › Connections › GitLab.");
         if (code is >= 300 and < 400)
             throw new GitLabErrorException("GitLab sent the request somewhere else. Use the address the server answers on.");
         if (response.StatusCode == HttpStatusCode.TooManyRequests)

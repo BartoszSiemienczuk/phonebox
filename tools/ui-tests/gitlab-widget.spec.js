@@ -42,7 +42,7 @@ test('the to-do titles only come with the own option of the widget on', async ({
 
 test('a turned-off GitLab says where to turn it on and shows nothing else', async ({ page }) => {
   await open(page, config({}, { enabled: false }));
-  await expect(page.locator('.w-gitea .gh-err')).toHaveText('Turn on GitLab in Settings › General');
+  await expect(page.locator('.w-gitea .gh-err')).toHaveText('Turn on GitLab in Settings › Connections');
   await expect(page.locator('.w-gitea .gh-list .gh-pr')).toHaveCount(0);
 });
 
@@ -52,4 +52,10 @@ test('without a Source the widget stays on Gitea, as pages saved before the opti
   await expect(page.locator('.w-gitea .gh-sec').nth(2)).toContainText('My pull requests');
   await open(page, config());
   await expect(page.locator('.w-gitea .s-label')).toHaveText('GitLab');
+});
+
+test('a turned-off Gitea also says how to show GitLab instead', async ({ page }) => {
+  await open(page, { ...config({ source: undefined }), gitea: { enabled: false } });
+  await expect(page.locator('.w-gitea .gh-err'))
+    .toHaveText("Turn on Gitea in Settings › Connections For GitLab, set this widget's Source to GitLab.");
 });

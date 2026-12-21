@@ -11,7 +11,7 @@ The phone cannot open a merge request either, so the widget only shows them.
 1. In GitLab, open **Preferences › Access tokens** (on GitLab.com: your avatar › **Edit profile** › **Access tokens**),
    select **Add new token**, give it a name and an expiry date, tick only the **`read_api`** scope and create it. Copy the
    token: GitLab shows it only once.
-2. In **Settings › General › GitLab**, turn on **Connect GitLab**. Leave **Server address** empty for GitLab.com, or enter
+2. In **Settings › Connections › GitLab**, turn on **Connect GitLab**. Leave **Server address** empty for GitLab.com, or enter
    the address of your own GitLab server (for example `https://gitlab.example.com`). Paste the token and save.
 3. Add a **Gitea or GitLab** widget (AI & code) to a page and set its **Source** to **GitLab**.
 
